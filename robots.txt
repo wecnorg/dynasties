@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dynasties.wecn.org/sitemap.xml
+Sitemap: https://dynasties.wecn.org/sitemap-en.xml
